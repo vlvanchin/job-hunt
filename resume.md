@@ -16,12 +16,12 @@ Singapore | Singaporean Citizen | **Eligible for US FTA H-1B1 Visa** (Fast-track
 
 ---
 
-## Key Certifications & Accreditations
+## Key Certifications & Accreditation
 
 * **Certified LeSS Practitioner** (Large-Scale Scrum)
 * **Certified Scrum Master (CSM)** – Scrum Alliance[cite: 1]
 * **Certified Scrum Developer (CSD)** – Scrum Alliance[cite: 1]
-* **Docker & Ansible Professional Certifications** – Linux Academy[cite: 1]
+* **Certified Scrum Product Owner (CSPO)** – Scrum Alliance[cite: 1]
 
 ---
 
@@ -30,10 +30,10 @@ Singapore | Singaporean Citizen | **Eligible for US FTA H-1B1 Visa** (Fast-track
 * **Agile & Scaled Frameworks:** Scrum, Large-Scale Scrum (LeSS), Kanban, Site Reliability Engineering (SRE) Practices[cite: 1].
 * **Agile Facilitation & Coaching:** Sprint Planning, Sprint Reviews, Retrospectives, Backlog Refinement, Dependency Mapping, Impediment Resolution, Capacity & Velocity Forecasting, Stakeholder & Product Owner Alignment[cite: 1].
 * **Cloud, GitOps & Container Platforms:** Bosch Internal Cloud (BICs), Red Hat OpenShift (`oc`, CRC, Helm), Kubernetes (Minikube, Kubectl, Kubeadm), GitOps (Argo CD), Cloud Foundry (CF-CLI, Ops/Apps Manager), AWS (EC2, S3, Elastic Beanstalk), Azure, Linode[cite: 1].
-* **DevSecOps, CI/CD & Doc-as-Code:** Automated Delivery (Jenkins, Concourse), Static Site & Documentation Generation (Hugo, Markdown), Artifact & Binary Management (JFrog Artifactory, Xray), Code Quality & Scanning (SonarQube, CLM), Open-Source & License Governance (Blackduck, FossID, GDPR Compliance)[cite: 1].
-* **Monitoring, Observability & SRE:** Splunk (Dashboards & Alerts), AppDynamics, Uptrends, SLO/SLA Tracking, Disaster Recovery & High-Availability Architecture[cite: 1].
+* **DevSecOps, CI/CD & Doc-as-Code:** Dependency Update & Patching Automation (Renovate), Automated Delivery (Jenkins, Concourse), Static Site & Documentation Generation (Hugo, Markdown), Artifact & Binary Management (JFrog Artifactory, Xray), Code Quality & Scanning (SonarQube, CLM), Open-Source & License Governance (Blackduck, FossID, GDPR Compliance)[cite: 1].
+* **Monitoring, Observability & SRE:** Splunk (Dashboards & Alerts), AppDynamics, SLO/SLA Tracking, Disaster Recovery & High-Availability Architecture[cite: 1].
 * **Full-Stack Engineering & Scripting:** Java, Python, Groovy, Shell Scripting (Bash), Node.js, SQL (MySQL), REST APIs, Microservices, Git, SVN[cite: 1].
-* **Workflow & Collaboration Tooling:** JIRA Administration & Custom Workflow Design, Confluence, MS Teams, Mentimeter[cite: 1].
+* **Workflow & Collaboration Tooling:** JIRA Administration & Custom Workflow Design, Confluence, MS Teams, Mentimeter, Miro [cite: 1].
 
 ---
 
@@ -53,6 +53,7 @@ Progressed over **19 years at Robert Bosch** from an **Agile Developer** to a **
 
 ##### **2. Bosch Internal Cloud Service (BICs) & Developer Platform** *(2019 – Present)*
 * **Scrum Master & LeSS Squad Coaching:** Steered sprint rituals, backlog refinement, dependency mapping, and release planning for a 10-person cross-functional DevOps squad using Scrum and LeSS principles, increasing sprint completion predictability and reducing blocker resolution times[cite: 1].
+* **Recent Development – Renovate Patching Service:** Helped develop Renovate into a holistic dependency-patching service, partnering with stakeholders and service owners. Applied Scrum Product Owner practices to clarify needs, prioritize the backlog, and align delivery.
 * **SRE & Enterprise Cloud Operations:** Combined SRE reliability practices with agile delivery to sustain **99.9X% service availability** for the multi-tenant Bosch Internal Cloud hosted on Cloud Foundry and OpenShift[cite: 1].
 * **DevSecOps Automation:** Spearheaded end-to-end automated deployment pipelines with Concourse, Jenkins, Docker, and JFrog, slashing release deployment windows from days to automated hourly cycles[cite: 1].
 * **Governance & Compliance:** Integrated automated Blackduck, FossID, and JFrog Xray scans into active deployment gates, guaranteeing strict GDPR, open-source license, and internal security compliance[cite: 1].
