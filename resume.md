@@ -28,12 +28,12 @@ Singapore | Singaporean Citizen | **Eligible for US FTA H-1B1 Visa** (Fast-track
 ## Core Competencies & Technical Skills
 
 * **Agile & Scaled Frameworks:** Scrum, Large-Scale Scrum (LeSS), Kanban, Site Reliability Engineering (SRE) Practices.
-* **Agile Facilitation & Coaching:** Sprint Planning, Sprint Reviews, Retrospectives, Backlog Refinement, Dependency Mapping, Impediment Resolution, Capacity & Velocity Forecasting, Stakeholder & Product Owner Alignment[cite: 1].
-* **Cloud, GitOps & Container Platforms:** Bosch Internal Cloud (BICs), Red Hat OpenShift (`oc`, CRC, Helm), Kubernetes (Minikube, Kubectl, Kubeadm), GitOps (Argo CD), Cloud Foundry (CF-CLI, Ops/Apps Manager), AWS (EC2, S3, Elastic Beanstalk), Azure, Linode[cite: 1].
-* **DevSecOps, CI/CD & Doc-as-Code:** Dependency Update & Patching Automation (Renovate), Automated Delivery (Jenkins, Concourse), Static Site & Documentation Generation (Hugo, Markdown), Artifact & Binary Management (JFrog Artifactory, Xray), Code Quality & Scanning (SonarQube, CLM), Open-Source & License Governance (Blackduck, FossID, GDPR Compliance)[cite: 1].
-* **Monitoring, Observability & SRE:** Splunk (Dashboards & Alerts), AppDynamics, SLO/SLA Tracking, Disaster Recovery & High-Availability Architecture[cite: 1].
-* **Full-Stack Engineering & Scripting:** Java, Python, Groovy, Shell Scripting (Bash), Node.js, SQL (MySQL), REST APIs, Microservices, Git, SVN[cite: 1].
-* **Workflow & Collaboration Tooling:** JIRA Administration & Custom Workflow Design, Confluence, MS Teams, Mentimeter, Miro [cite: 1].
+* **Agile Facilitation & Coaching:** Sprint Planning, Sprint Reviews, Retrospectives, Backlog Refinement, Dependency Mapping, Impediment Resolution, Capacity & Velocity Forecasting, Stakeholder & Product Owner Alignment.
+* **Cloud, GitOps & Container Platforms:** Bosch Internal Cloud (BICs), Red Hat OpenShift (`oc`, CRC, Helm), Kubernetes (Minikube, Kubectl, Kubeadm), GitOps (Argo CD), Cloud Foundry (CF-CLI, Ops/Apps Manager), AWS (EC2, S3, Elastic Beanstalk), Azure, Linode.
+* **DevSecOps, CI/CD & Doc-as-Code:** Dependency Update & Patching Automation (Renovate), Automated Delivery (Jenkins, Concourse), Static Site & Documentation Generation (Hugo, Markdown), Artifact & Binary Management (JFrog Artifactory, Xray), Code Quality & Scanning (SonarQube, CLM), Open-Source & License Governance (Blackduck, FossID, GDPR Compliance).
+* **Monitoring, Observability & SRE:** Splunk (Dashboards & Alerts), AppDynamics, SLO/SLA Tracking, Disaster Recovery & High-Availability Architecture.
+* **Full-Stack Engineering & Scripting:** Java, Python, Groovy, Shell Scripting (Bash), Node.js, SQL (MySQL), REST APIs, Microservices, Git, SVN.
+* **Workflow & Collaboration Tooling:** JIRA Administration & Custom Workflow Design, Confluence, MS Teams, Mentimeter, Miro.
 
 ---
 
@@ -42,12 +42,12 @@ Singapore | Singaporean Citizen | **Eligible for US FTA H-1B1 Visa** (Fast-track
 ### **Robert Bosch Pte Ltd, Singapore**
 **Scrum Master & LeSS Practitioner | Full-Stack developer, Cloud & Systems Engineer** *(Progressed from Agile Developer)* | *Aug 2007 – Dec 2026*
 
-Progressed over **19 years at Robert Bosch** from an **Agile Developer** to a **Full-Stack, Cloud, and Systems Engineer**, and ultimately a **Scrum Master and Certified LeSS Practitioner**[cite: 1]. Guided cross-functional squads across high-scale enterprise cloud, Documentation-as-a-Service, microservices, and workflow infrastructure powering hundreds of internal projects worldwide[cite: 1].
+Progressed over **19 years at Robert Bosch** from an **Agile Developer** to a **Full-Stack, Cloud, and Systems Engineer**, and ultimately from an active team member to a **Scrum Master and Certified LeSS Practitioner**. Guided cross-functional squads across high-scale enterprise cloud, Documentation-as-a-Service, microservices, and workflow infrastructure powering hundreds of internal projects worldwide.
 
 #### **Key Programs & Delivery Streams:**
 
 ##### **1. Bosch Internal Cloud Service (BICs) & Developer Platform** *(2019 – Present)*
-* **Scrum Master & LeSS Squad Coaching:** Steered sprint rituals, backlog refinement, dependency mapping, and release planning for a 10-person cross-functional DevOps squad using Scrum and LeSS principles, increasing sprint completion predictability and reducing blocker resolution times[cite: 1].
+* **Scrum Master & LeSS Squad Coaching:** Steered sprint rituals, backlog refinement, dependency mapping, and release planning for a 10-person cross-functional DevOps squad using Scrum and LeSS principles, increasing sprint completion predictability and reducing blocker resolution times.
 * **Recent Development – Renovate Patching Service:** Helped develop Renovate into a holistic dependency-patching service, partnering with stakeholders and service owners. Applied Scrum Product Owner practices to clarify needs, prioritize the backlog, and align delivery.
 * **SRE & Enterprise Cloud Operations:** Combined SRE reliability practices with agile delivery to sustain **98% service availability** for the multi-tenant Bosch Internal Cloud hosted on Cloud Foundry and OpenShift.
 * **DevSecOps Automation:** Spearheaded end-to-end automated deployment pipelines with Concourse, Jenkins, Docker, and JFrog, slashing release deployment windows from days to automated hourly cycles.
