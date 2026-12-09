@@ -1,6 +1,6 @@
 # Vanchinathan Lokanathan
 **Scrum Master | Agile Coach | Agile Technical Delivery Lead**  
-Singapore | Singaporean Citizen | **Eligible for US FTA H-1B1 Visa** (Fast-track quota)  
+Singapore | Singaporean Citizen |  
 📞 +65 98276894 | ✉️ [Email Me ](vanchin@gmail.com) 
 🔗 [LinkedIn Profile](https://www.linkedin.com/in/vanchinathan-vanchin-lokanathan-4672084) | 💻 [GitHub Profile](https://github.com/vlvanchin)
 
